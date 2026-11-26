@@ -11,7 +11,6 @@ import { FormsModule } from '@angular/forms';
 export class AppComponent {
   readonly whatsappNumber = '919959651194';
   readonly currentYear = new Date().getFullYear();
-  submitted = false;
 
   enquiry = {
     name: '',
@@ -21,17 +20,20 @@ export class AppComponent {
     details: ''
   };
 
+  selectService(service: string): void {
+    this.enquiry.service = service;
+  }
+
   sendEnquiry(): void {
-    this.submitted = true;
     const message = [
-      'Hello New Strategies Consultant! I would like to discuss a project.',
+      'Hello New Strategies Consultant! I would like to discuss a construction project.',
       '',
       `Name: ${this.enquiry.name.trim()}`,
       `Phone: +91 ${this.enquiry.phone.trim()}`,
       `Service: ${this.enquiry.service}`,
-      `Project location: ${this.enquiry.location.trim() || 'Not provided'}`,
+      `Project location: ${this.enquiry.location.trim()}`,
       `Project details: ${this.enquiry.details.trim()}`
-    ].join('\n');
+    ].join('\\n');
 
     const whatsappUrl = `https://wa.me/${this.whatsappNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
