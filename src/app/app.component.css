@@ -69,3 +69,25 @@
 .footer{background:#173d34;color:#c6d9ce}
 .footer strong{color:#fff}
 @media(max-width:560px){.hero{background:linear-gradient(160deg,#f2faf5,#fff4e9)}.hero-note{border-radius:15px}.nav nav .nav-cta{border-radius:30px}}
+
+/* NSC BUILD logo lockup and aligned footer */
+.brand{display:flex;align-items:center;gap:11px}
+.brand-symbol{width:48px;height:44px;flex:0 0 auto;color:#16745e}
+.brand-lockup{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.brand-name{display:block;font:800 20px/1 Manrope;letter-spacing:-.045em;color:#145a4a}
+.brand-name b{font-weight:800;color:#145a4a}
+.brand-name em{font-style:normal;color:#e87932}
+.brand-lockup small{display:block;font:800 8px/1.2 'DM Sans';letter-spacing:.16em;color:#668276}
+.footer{padding:34px 0 18px}
+.footer-content{display:flex;flex-direction:column;align-items:center;text-align:center;gap:13px}
+.footer-brand{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#a8d2bd}
+.footer-symbol{width:72px;height:62px;color:#55a88b}
+.footer-lockup{display:flex;flex-direction:column;align-items:center;gap:6px}
+.footer-lockup strong{font:800 27px/1 Manrope;letter-spacing:-.04em;color:#e8f5ed}
+.footer-lockup strong b{color:#a8d2bd}
+.footer-lockup strong em{font-style:normal;color:#f39a5d}
+.footer-lockup small{font:800 9px/1.2 'DM Sans';letter-spacing:.2em;color:#a8c6b6}
+.footer-content>p{margin:2px 0 12px;color:#c6d9ce;font-size:12px}
+.footer-bottom{width:100%;border-top:1px solid #ffffff25;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:16px;color:#c6d9ce;font-size:11px}
+.footer-bottom a{color:#f3b17e;text-decoration:none;font-weight:700}
+@media(max-width:560px){.brand-symbol{width:39px;height:38px}.brand-name{font-size:17px}.brand-lockup small{font-size:7px}.footer-bottom{flex-direction:column;gap:9px}}
